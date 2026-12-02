@@ -12,9 +12,9 @@ The base image is `alpine`. The image is not the closed-source [`hashicorp/terra
 
 | Tag | Dockerfile Build Context |
 |:-------:|:---------:|
-| `:1.17.2`, `:latest` | [View](variants/1.17.2) |
-| `:1.17.2-jq-sops-ssh-step` | [View](variants/1.17.2-jq-sops-ssh-step) |
-| `:1.17.2-jq-libvirt-sops-ssh-step` | [View](variants/1.17.2-jq-libvirt-sops-ssh-step) |
+| `:1.17.3`, `:latest` | [View](variants/1.17.3) |
+| `:1.17.3-jq-sops-ssh-step` | [View](variants/1.17.3-jq-sops-ssh-step) |
+| `:1.17.3-jq-libvirt-sops-ssh-step` | [View](variants/1.17.3-jq-libvirt-sops-ssh-step) |
 | `:1.16.7` | [View](variants/1.16.7) |
 | `:1.16.7-jq-sops-ssh-step` | [View](variants/1.16.7-jq-sops-ssh-step) |
 | `:1.16.7-jq-libvirt-sops-ssh-step` | [View](variants/1.16.7-jq-libvirt-sops-ssh-step) |
